@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left Ear -->
+    <path
+        android:fillColor="#4B5563"
+        android:pathData="M28,44 L30,24 L46,34 Z" />
+    <path
+        android:fillColor="#F9A8D4"
+        android:pathData="M32,40 L33,29 L42,35 Z" />
+    <!-- Right Ear -->
+    <path
+        android:fillColor="#4B5563"
+        android:pathData="M80,44 L78,24 L62,34 Z" />
+    <path
+        android:fillColor="#F9A8D4"
+        android:pathData="M76,40 L75,29 L66,35 Z" />
+    <!-- Head base -->
+    <path
+        android:fillColor="#6B7280"
+        android:pathData="M24,56 C24,38 38,30 54,30 C70,30 84,38 84,56 C84,72 70,80 54,80 C38,80 24,72 24,56 Z" />
+    <!-- Cheeks (white fluff) -->
+    <path
+        android:fillColor="#F3F4F6"
+        android:pathData="M26,61 C26,54 34,50 42,56 C46,60 44,74 34,74 C28,74 26,67 26,61 Z" />
+    <path
+        android:fillColor="#F3F4F6"
+        android:pathData="M82,61 C82,54 74,50 66,56 C62,60 64,74 74,74 C80,74 82,67 82,61 Z" />
+    <!-- Bandit Mask -->
+    <path
+        android:fillColor="#1F2937"
+        android:pathData="M29,51 C31,44 43,43 49,49 C51,52 50,59 43,60 C35,61 28,57 29,51 Z" />
+    <path
+        android:fillColor="#1F2937"
+        android:pathData="M79,51 C77,44 65,43 59,49 C57,52 58,59 65,60 C73,61 80,57 79,51 Z" />
+    <!-- Eyes -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,52 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M66,52 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#111827"
+        android:pathData="M43,52 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path
+        android:fillColor="#111827"
+        android:pathData="M65,52 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <!-- Snout -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,64 C42,57 48,54 54,54 C60,54 66,57 66,64 C66,71 60,75 54,75 C48,75 42,71 42,64 Z" />
+    <!-- Nose -->
+    <path
+        android:fillColor="#1F2937"
+        android:pathData="M49,61 C49,59 51,58 54,58 C57,58 59,59 59,61 C59,64 56,66 54,66 C52,66 49,64 49,61 Z" />
+    <!-- Lightning bolt badge on forehead -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M56,33 L50,41 L54,41 L52,47 L58,39 L54,39 Z" />
+</vector>
